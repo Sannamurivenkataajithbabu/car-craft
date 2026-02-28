@@ -1,0 +1,492 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0d1117;
+  color: white;
+  padding-top: 100px;
+}
+
+/* ================= NAVBAR ================= */
+
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.8);
+  z-index: 1000;
+}
+
+.logo img {
+  height: 60px;
+  width: auto;
+}
+
+/* NAVBAR LINKS */
+nav {
+  display: flex;
+  align-items: center;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  position: relative;
+}
+
+nav a:hover {
+  color: #ff3c00;
+}
+
+/* CALL BUTTON */
+.call-btn {
+  background: #ff3c00;
+  padding: 10px 20px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.call-btn:hover {
+  background: #cc3000;
+  color: white;
+}
+
+/* DROPDOWN CONTAINER */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* DROPDOWN MENU */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 35px;
+  left: 0;
+  background: white;
+  min-width: 180px;
+  border-radius: 6px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  overflow: hidden;
+  z-index: 1000;
+}
+
+/* DROPDOWN LINKS */
+.dropdown-content a {
+  display: block;
+  padding: 12px 15px;
+  color: #333;
+  margin: 0;
+}
+
+.dropdown-content a:hover {
+  background: #f4f4f4;
+  color: #ff3c00;
+}
+
+/* SHOW DROPDOWN ON HOVER */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* SERVICES DROPDOWN */
+.services-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* BIG ORANGE MENU */
+.services-menu {
+  display: none;
+  position: absolute;
+  top: 50px;   /* adjust for header height */
+  left: 0;
+  width: 280px;
+  background: #ff3c00;
+  flex-direction: column;
+  padding: 20px 0;
+  z-index: 2000;
+}
+
+/* SERVICE LINKS */
+.services-menu a {
+  display: block;
+  padding: 15px 25px;
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.services-menu a:hover {
+  background: #cc3000;
+}
+
+/* SHOW MENU */
+.services-dropdown:hover .services-menu {
+  display: flex;
+}
+
+
+
+/* PAGE TITLE */
+.page-title {
+    text-align: center;
+    padding: 200px 20px;
+    color: white;
+
+    background-image: url("images/Exterior\ Car\ Detailing.png"); /* your image path */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+/* Dark overlay for better text visibility */
+.page-title::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6); /* dark overlay */
+}
+
+/* Make text above overlay */
+.page-title h1,
+.page-title h2,
+.page-title p {
+    position: relative;
+    z-index: 2;
+}
+
+.page-title h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.page-title p {
+    font-size: 18px;
+    color: #ddd;
+}
+
+
+
+/* FEATURES SECTION */
+.features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 in one row */
+    gap: 25px;
+    padding: 30px 8%;
+    background: #f5f7fa;
+}
+
+/* INDIVIDUAL BOX */
+.feature-box {
+    background: #ffffff;
+    padding: 15px 10px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+/* ICON STYLE */
+.feature-box i {
+    font-size: 40px;
+    color: #ff3c00; /* Change to your theme color */
+    margin-bottom: 15px;
+}
+
+/* HEADING */
+.feature-box h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #111;
+}
+
+/* PARAGRAPH */
+.feature-box p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* HOVER EFFECT */
+.feature-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 992px) {
+    .features {
+        grid-template-columns: repeat(2, 1fr); /* 2 per row on tablet */
+    }
+}
+
+@media (max-width: 600px) {
+    .features {
+        grid-template-columns: 1fr; /* 1 per row on mobile */
+    }
+}
+
+
+
+/* ============================= */
+/* CAR DETAILING SERVICES SECTION */
+/* ============================= */
+
+.services {
+    padding: 70px 8%;
+    background: #f4f7f9;   /* Slightly premium light shade */
+    text-align: center;
+}
+
+/* HEADING */
+.services h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+    font-weight: 700;
+    color: #111;
+}
+
+.services span {
+    color: #d95909;   /* Premium blue for detailing theme */
+}
+
+/* INTRO TEXT */
+.service-intro-text {
+    max-width: 750px;
+    margin: 0 auto 50px;
+    color: #666;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* GRID - 3 IN ONE ROW */
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* CARD */
+.detail-box {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.detail-box:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* IMAGE */
+.detail-box img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+.detail-box:hover img {
+    transform: scale(1.08);
+}
+
+/* CONTENT */
+.detail-content {
+    padding: 22px;
+}
+
+.detail-content h3 {
+    margin-bottom: 12px;
+    font-size: 21px;
+    color: #111;
+    font-weight: 600;
+}
+
+.detail-content p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+
+
+/* BUTTON */
+.book-btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 22px;
+    background:#ff3c00;
+    color:#fff;
+    text-decoration:none;
+    border-radius:25px;
+    font-size:14px;
+    transition:0.3s ease;
+}
+
+.book-btn:hover{
+    background:#cc2f00;
+    transform:translateY(-2px);
+}
+
+
+/* ============================= */
+/* RESPONSIVE DESIGN */
+/* ============================= */
+
+@media (max-width: 992px) {
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .services h2 {
+        font-size: 26px;
+    }
+}
+
+
+/* ===== FOOTER MAIN ===== */
+.footer {
+  background: linear-gradient(120deg, #111111, #1a1a1a);
+  color: #ffffff;
+  overflow: hidden;
+}
+
+/* ===== FOOTER CONTAINER ===== */
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  padding: 60px 80px;
+}
+
+/* ===== FOOTER COLUMNS ===== */
+.footer-col h3 {
+  margin-bottom: 18px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #db6809;
+  position: relative;
+}
+
+/* Underline effect */
+.footer-col h3::after {
+  content: "";
+  width: 40px;
+  height: 3px;
+  background: #db6809;
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  border-radius: 4px;
+}
+
+.footer-col p {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+/* ===== LIST ===== */
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+  font-size: 14.5px;
+  color: #ccc;
+  transition: 0.3s;
+}
+
+.footer-col ul li a {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s;
+}
+
+.footer-col ul li:hover {
+  color: #db6809;
+  padding-left: 8px;
+}
+
+/* ===== FOOTER BOTTOM ===== */
+.footer-bottom {
+  text-align: center;
+  padding: 18px;
+  font-size: 14px;
+  background: #0a0a0a;
+  color: #999;
+  border-top: 1px solid #222;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1000px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 40px 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    padding: 40px 25px;
+  }
+}
+
+
+/* SOCIAL ICONS */
+.social-icons {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: #222;
+  color: #d25a0f;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+  background: #d53803;
+  color: #111;
+  transform: translateY(-5px);
+}
